@@ -1,0 +1,7 @@
+{
+  "name": "Aura Calc Pro",
+  "description": "A high-fidelity mobile-inspired calculator with standard arithmetic, scientific functions, and a built-in AI assistant for complex math explanations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
